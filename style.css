@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bitcount+Grid+Double:wght@100..900&family=Bitcount+Prop+Single:wght@100..900&family=Michroma&family=Oswald:wght@200..700&family=Permanent+Marker&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Righteous&family=Roboto+Slab:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Rubik+80s+Fade&display=swap');
+
+*{
+    box-sizing: border-box;
+}
+
+
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    min-height: 100vh;
+}
+
+
+h1{
+    font-family: "Righteous", sans-serif;
+    text-align: center;
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 40px 0;
+}
+
+
+.main-container{
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 40px;
+    padding: 20px;
+}
+
+
+.form-container,
+.card-container{
+    background: linear-gradient(145deg, #ffffff, #e6f4f7);
+    padding: 25px 30px;
+    border-radius: 18px;
+    min-height: 430px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-container:hover,
+.card-container:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.35);
+}
+
+
+.form-container{
+    width: 330px;
+}
+
+.form-container label{
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+    color: #105d75;
+    font-size: 14px;
+}
+
+.form-container input{
+    width: 100%;
+    margin-top: 6px;
+    padding: 10px 12px;
+    color: #0f2027;
+    background: linear-gradient(135deg, #dff5ff, #b9e9f7);
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    outline: none;
+}
+
+.form-container input:focus{
+    box-shadow: 0 0 0 2px rgba(16, 93, 117, 0.3);
+}
+
+
+button{
+    width: 100%;
+    background: linear-gradient(135deg, #105d75, #1fbad6);
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    border-radius: 10px;
+    margin-top: 25px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover{
+    background: linear-gradient(135deg, #1fbad6, #105d75);
+    transform: scale(1.03);
+}
+
+
+.card-container{
+    width: 280px;
+    font-family: "Permanent Marker", cursive;
+    color: #105d75;
+    text-align: center;
+}
+
+.product-image{
+    width: 120px;
+    height: 120px;
+    border-radius: 14px;
+    object-fit: cover;
+    border: 3px solid #1fbad6;
+    margin: 0 auto 15px;
+}
+
+
+@media (max-width: 768px){
+    h1{
+        font-size: 24px;
+        margin-bottom: 25px;
+    }
+
+    .main-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .form-container,
+    .card-container{
+        width: 90%;
+        min-height: auto;
+    }
+}
+
+@media (max-width: 480px){
+    .form-container,
+    .card-container{
+        padding: 20px;
+    }
+
+    button{
+        font-size: 14px;
+        padding: 10px;
+    }
+}

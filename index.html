@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ecommerce Product Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Product Entry & Preview System</h1>
+
+    <div class="main-container">
+
+        <div class="form-container">
+            <label for="name">Product Name</label>
+            <input type="text" id="name" placeholder="Enter Product Name">
+
+            <label for="price">Price</label>
+            <input type="number" id="price" placeholder="Enter a Price">
+
+            <label for="description">Description</label>
+            <input type="text" id="description" placeholder="Enter a Description">
+
+            <label for="image">Product Image</label>
+            <input type="file" id="image" accept="image/*">
+
+            <label for="category">Category</label>
+            <input type="text" id="category" placeholder="Enter Category">
+
+            <label for="rating">Ratings (out of 5)</label>
+            <input type="number" id="rating" placeholder="Enter Rating">
+
+            <label for="warranty">Warranty Period</label>
+            <input type="text" id="warranty" placeholder="Enter Warranty Period">
+
+            <label for="company">Company Name</label>
+            <input type="text" id="company" placeholder="Enter Company Name">
+
+            <label for="policy">Return Policy</label>
+            <input type="text" id="policy" placeholder="Enter Return Policy">
+
+            <button id="submitbutton">Submit Product</button>
+        </div>
+
+        <div class="card-container">
+            <div class="product-card" id="productcard">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxpgeY6SKlcqudtOdF3bbNA2dkBXqLtnFhKA&s"
+                     alt="product image" class="product-image" id="productimage">
+
+                <h2 id="productname">Product Name</h2>
+                <p id="productprice">Price</p>
+                <p id="productdescription">Description</p>
+                <p id="productcategory">Category</p>
+                <p id="productrating">Rating</p>
+                <p id="productwarranty">Warranty Period</p>
+                <p id="productcompany">Company Name</p>
+                <p id="productpolicy">Return Policy</p>
+            </div>
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
